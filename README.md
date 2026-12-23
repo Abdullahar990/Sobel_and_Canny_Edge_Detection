@@ -2,7 +2,7 @@
 
 Compares Sobel gradients in x and y, their combined size, and Canny edges on one image.
 
-**More:** https://portfolio-zeta-flame-50.vercel.app/notebooks
+**More:** https://m-abdullah-ab.vercel.app/notebooks
 
 ![Saved output of the notebook](output.png)
 
